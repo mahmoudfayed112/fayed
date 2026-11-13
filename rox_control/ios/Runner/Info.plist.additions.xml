@@ -1,0 +1,9 @@
+<!--
+  Add these keys inside the top-level <dict> of ios/Runner/Info.plist
+  (after running `flutter create .` to generate the iOS runner).
+  iOS requires a human-readable reason string for Bluetooth access.
+-->
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>Rox Control uses Bluetooth to connect to and control your ROX01 car.</string>
+<key>NSBluetoothPeripheralUsageDescription</key>
+<string>Rox Control uses Bluetooth to connect to and control your ROX01 car.</string>

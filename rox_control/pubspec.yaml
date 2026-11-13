@@ -1,0 +1,30 @@
+name: rox_control
+description: "Remote control app for the ROX01 car over Bluetooth Low Energy."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # BLE: scan, connect, discover services/characteristics, read/write/notify.
+  flutter_blue_plus: ^1.32.12
+
+  # Runtime permission requests (location/bluetooth on Android).
+  permission_handler: ^11.3.1
+
+  # Lightweight state management.
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
